@@ -1,0 +1,35 @@
+.feed-tabs {
+  display: flex;
+  align-items: flex-start;
+  padding: 0.4rem 1rem; /* less horizontal padding */
+  gap: 1rem;
+  border-bottom: 1px solid #e6e6e6;
+  background-color: #fafafa;
+  margin-top: 0; /* no gap from top */
+}
+
+.feed-tabs .plus,
+.feed-tabs .more {
+  font-size: 1.2rem;
+  color: #757575;
+  cursor: pointer;
+}
+
+.feed-tabs .tab {
+  background: none;
+  border: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+  color: #757575;
+  padding: 0.3rem 0;
+}
+
+.feed-tabs .tab:hover {
+  color: black;
+}
+
+.feed-tabs .tab.active {
+  border-bottom: 2px solid black;
+  color: black;
+  font-weight: 500;
+}

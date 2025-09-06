@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+  color: #222;
+}
+
+.container {
+  display: flex;
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem;
+}
+
+.feed {
+  flex: 3;
+}
+
+.sidebar {
+  flex: 1;
+  margin-left: 2rem;
+}

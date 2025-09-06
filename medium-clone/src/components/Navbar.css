@@ -1,0 +1,68 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 1.5rem;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+
+.search {
+  flex: 1;
+  margin: 0 1rem;
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+}
+
+.write-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  margin-right: 1rem;
+  cursor: pointer;
+}
+
+.icon {
+  margin-right: 1rem;
+  cursor: pointer;
+}
+
+.avatar {
+  background: #555;
+  color: white;
+  border-radius: 50%;
+  padding: 0.4rem 0.6rem;
+}
+
+.navbar .input.is-rounded {
+  background-color: white !important; /* White background */
+  color: black !important;            /* Black text */
+  border: 1px solid #ccc;              /* Optional border */
+}
+
+.navbar .input.is-rounded::placeholder {
+  color: #555; /* Slightly darker placeholder text */
+}
+
+.navbar .button .is-black .is-small{
+    background-color: white !important; /* White background */
+  color: black !important;            /* Black text */
+  border: 1px solid #ccc;   
+}
+
+.navbar .button .is-black .is-small::placeholder {
+  color: #555; /* Slightly darker placeholder text */
+}

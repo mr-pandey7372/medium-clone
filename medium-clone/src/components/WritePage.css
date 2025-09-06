@@ -1,0 +1,42 @@
+/* src/components/WritePage.css */
+.section {
+    background: #fff !important; /* remove Bulma’s default background */
+    padding: 2rem 1rem;
+  }
+  
+  .container {
+    background: #fff; /* optional: white card-style background */
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+  }
+  
+/* Topbar */
+.writepage-topbar {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .back-btn {
+    background: transparent;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    color: #333;
+    margin-right: 12px;
+    transition: transform 0.2s ease;
+  }
+  
+  .back-btn:hover {
+    transform: translateX(-2px);
+    color: #000;
+  }
+  
+  .topbar-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #222;
+  }

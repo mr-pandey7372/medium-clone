@@ -1,0 +1,20 @@
+/* src/components/HomePage.css */
+.homepage {
+  background-color: #fafafa;
+  
+}
+
+.main-content {
+  display: flex;
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem;
+}
+
+.main-content > :first-child {
+  flex: 3;
+}
+
+.main-content > :last-child {
+  flex: 1;
+}

@@ -1,0 +1,54 @@
+.post-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid #eee;
+  padding: 1.5rem 0;
+}
+
+.post-content {
+  flex: 1;
+}
+
+.post-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.avatar {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+}
+
+.title {
+  color: black;  
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+.description {
+  color: #555;
+}
+
+.subtitle {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.post-footer {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: #777;
+  font-size: 0.85rem;
+}
+
+.post-image img {
+  width: 150px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 4px;
+}

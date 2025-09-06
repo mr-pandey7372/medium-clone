@@ -1,0 +1,43 @@
+.right-sidebar {
+  padding-left: 2rem;
+  font-size: 0.9rem;
+}
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.pick {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.pick .name {
+  font-weight: 600;
+}
+
+.pick .post-title {
+  color: #000;
+  font-weight: 500;
+}
+
+.pick .date {
+  color: #777;
+  font-size: 0.8rem;
+}
+
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.topic {
+  background: #f2f2f2;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}

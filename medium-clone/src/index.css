@@ -1,0 +1,65 @@
+/* Import Bulma for basic layout utilities */
+@import 'bulma/css/bulma.min.css';
+
+/* Global font and colors similar to Medium */
+:root {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Reset body so layout works like a blog feed */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Links like Medium */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Main layout container */
+main {
+  display: flex;
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem;
+}
+
+/* Left column for posts */
+.left-content {
+  flex: 3;
+  margin-right: 2rem;
+}
+
+/* Right column for sidebar */
+.right-content {
+  flex: 1;
+}
+
+/* Bulma overrides for buttons to match Medium */
+.button.is-black {
+  border-radius: 20px;
+  font-size: 0.85rem;
+  padding: 0.4rem 1rem;
+}
+
+/* Make navbar more like Medium */
+.navbar {
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.navbar-item h1 {
+  font-family: "Georgia", serif;
+}
+
+.input.is-rounded {
+  border-radius: 20px !important;
+}
+
+.button.is-black {
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
